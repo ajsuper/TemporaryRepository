@@ -1,0 +1,20 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-O3",
+      "-fopenmp",
+      "-I/home/amartin/Development/CPP/ProjectV/include",
+      "-I/home/amartin/Development/CPP/ProjectV/external/spdlog/include",
+      "-I/home/amartin/Development/CPP/ProjectV/external/json/include",
+      "-I/home/amartin/Development/CPP/ProjectV/external/glm",
+      "-o",
+      "main.o",
+      "main.cpp"
+    ],
+    "directory": "/home/amartin/Development/CPP/projectVDemos/NextOne",
+    "file": "/home/amartin/Development/CPP/projectVDemos/NextOne/main.cpp",
+    "output": "/home/amartin/Development/CPP/projectVDemos/NextOne/main.o"
+  }
+]

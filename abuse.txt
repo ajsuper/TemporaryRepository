@@ -1,0 +1,17 @@
+Negative window sizes
+error_callback not having proper inputs
+framebuffer_size_callback not having proper inputs
+Trying to use incorrect frame buffer key name.
+Negative scale values. 
+Adding a voxel out of bounds.
+
+
+add:
+createVoxel();
+
+Better handling of octree size
+
+chunkDataStructure();
+addVoxelBatchToChunk();
+addVoxelToBatch();
+createVoxel();
